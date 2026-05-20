@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-blue-500: #2a9d8f;
+  --color-gray-500: #6e7394;
+  --color-gray-600: #34384c;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #ffffff;
+  color: #34384c;
+  -webkit-font-smoothing: antialiased;
+}
